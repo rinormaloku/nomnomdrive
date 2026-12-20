@@ -27,7 +27,13 @@
       "@nestjs/platform-express>multer": "^2.5.0",
       "@nestjs/platform-ws>ws": "^8.21.0",
       "cross-spawn": "^7.1.2",
-      "node-llama-cpp>simple-git": "^4.0.2"
+      "node-llama-cpp>simple-git": "^4.0.2",
+      "js-yaml@4": "^4.3.2",
+      "picomatch@2": "^2.3.2",
+      "picomatch@4": "^4.0.4",
+      "@xmldom/xmldom@0.8": "^0.8.15",
+      "builder-util-runtime@9": "^9.7.0",
+      "tar@7": "^7.5.24"
     }
   }
 }
