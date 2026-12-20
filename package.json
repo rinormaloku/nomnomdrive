@@ -25,7 +25,9 @@
     "overrides": {
       "@nestjs/platform-express>body-parser": "^1.20.9",
       "@nestjs/platform-express>multer": "^2.5.0",
-      "@nestjs/platform-ws>ws": "^8.21.0"
+      "@nestjs/platform-ws>ws": "^8.21.0",
+      "cross-spawn": "^7.1.2",
+      "node-llama-cpp>simple-git": "^4.0.2"
     }
   }
 }
